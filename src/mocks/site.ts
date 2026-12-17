@@ -155,9 +155,10 @@ export const heroContent = {
 };
 
 const heroDefaults = [
-  { image: 'hero-baseball-stadium.webp', alt: 'Floodlit baseball stadium at night', focus: 'top' },
-  { image: 'hero-basketball-arena.webp', alt: 'Indoor basketball arena during a game', focus: 'bottom' },
-  { image: 'hero-swimming-pool.webp', alt: 'Underwater view of a swimming pool', focus: 'top' },
+  { image: 'hero-football-cheer.webp', alt: 'Football fans cheering in a floodlit stadium', focus: 'center' },
+  { image: 'hero-baseball-stadium-day.webp', alt: 'Baseball stadium packed with fans', focus: 'center' },
+  { image: 'hero-basketball-crowd.webp', alt: 'Basketball arena full of spectators', focus: 'center' },
+  { image: 'hero-swimming-open-water.webp', alt: 'Open-water swimming race with spectators', focus: 'center' },
 ];
 
 const heroSlides = (homeContent.heroSlides ?? []).filter((slide) => slide && slide.image);
@@ -202,7 +203,7 @@ const workCategoriesBase = [
     accent: brandColors.yellow,
     accentSoft: 'rgba(255, 241, 0, 0.18)',
     image:
-      `${uploadsBase}work-research.jpg`,
+      `${uploadsBase}mainmenu_research-projects.jpg`,
   },
   {
     id: 'events',
@@ -217,7 +218,7 @@ const workCategoriesBase = [
     accent: brandColors.green,
     accentSoft: 'rgba(0, 165, 80, 0.14)',
     image:
-      `${uploadsBase}work-events.jpg`,
+      `${uploadsBase}mainmenu_sporting-events-consulting.jpg`,
   },
   {
     id: 'global',
@@ -233,7 +234,7 @@ const workCategoriesBase = [
     accent: brandColors.red,
     accentSoft: 'rgba(236, 27, 35, 0.14)',
     image:
-      `${uploadsBase}work-global.jpg`,
+      `${uploadsBase}mainmenu_global-partnerships.png`,
   },
   {
     id: 'merchandising',
@@ -248,7 +249,7 @@ const workCategoriesBase = [
     accent: brandColors.cyan,
     accentSoft: 'rgba(0, 173, 238, 0.14)',
     image:
-      `${uploadsBase}work-merch.jpg`,
+      `${uploadsBase}mainmenu_merchandising.png`,
   },
 ];
 

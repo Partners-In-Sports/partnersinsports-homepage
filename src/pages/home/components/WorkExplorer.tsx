@@ -54,9 +54,11 @@ export default function WorkExplorer() {
                     src={category.image}
                     alt={`${category.name} — Partners in Sports`}
                     title={`${category.name} projects — Partners in Sports`}
-                    className="absolute inset-0 w-full h-full object-cover object-top opacity-85 transition-transform duration-[1100ms] ease-out group-hover:scale-[1.06]"
+                    className="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-[1100ms] ease-out group-hover:scale-[1.06]"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-foreground-950/92 via-foreground-950/50 to-foreground-950/25" />
+                  {/* 사진이 밝아도 글씨가 읽히도록: 전체를 살짝 눌러 주는 층 + 아래로 갈수록 진해지는 층 */}
+                  <div className="absolute inset-0 bg-foreground-950/30" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-foreground-950/90 via-foreground-950/45 to-foreground-950/20" />
                   <div
                     className="absolute inset-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100"
                     style={{ backgroundColor: 'var(--cat-soft)' }}

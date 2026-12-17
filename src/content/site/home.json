@@ -2,19 +2,24 @@
   "heroIntro": "리서치·전략, 스포츠 이벤트, 글로벌 파트너십, 머천다이징 전반에서 활동하는 스포츠 비즈니스 전문 기업입니다.",
   "heroSlides": [
     {
-      "image": "/uploads/hero-baseball-stadium.webp",
-      "alt": "Floodlit baseball stadium at night seen from behind home plate",
-      "focus": "top"
+      "image": "/uploads/hero-football-cheer.webp",
+      "alt": "Fans cheering with raised arms inside a floodlit football stadium at night",
+      "focus": "center"
     },
     {
-      "image": "/uploads/hero-basketball-arena.webp",
-      "alt": "Indoor basketball arena during a game with players on court",
-      "focus": "bottom"
+      "image": "/uploads/hero-baseball-stadium-day.webp",
+      "alt": "Baseball stadium full of fans seen from the upper deck",
+      "focus": "center"
     },
     {
-      "image": "/uploads/hero-swimming-pool.webp",
-      "alt": "Underwater view of a swimming pool with lane ropes and light ripples",
-      "focus": "top"
+      "image": "/uploads/hero-basketball-crowd.webp",
+      "alt": "Packed indoor basketball arena during a game",
+      "focus": "center"
+    },
+    {
+      "image": "/uploads/hero-swimming-open-water.webp",
+      "alt": "Swimmers racing in front of cheering spectators at an open-water event",
+      "focus": "center"
     }
   ],
   "workDescription": "스포츠 산업 전반에서 수행한 프로젝트를 소개합니다.",

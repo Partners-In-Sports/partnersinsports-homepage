@@ -244,6 +244,7 @@ collections:
                 options:
                   - { label: "위쪽", value: "top" }
                   - { label: "아래쪽", value: "bottom" }
+                  - { label: "가운데", value: "center" }
           - label: "Our Work 소개"
             name: "workDescription"
             widget: "string"

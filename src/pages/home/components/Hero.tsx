@@ -121,7 +121,9 @@ export default function Hero() {
               className={`absolute left-0 w-full object-cover ${
                 bg.focus === 'bottom'
                   ? 'bottom-0 h-[158%] object-bottom'
-                  : 'top-0 h-full object-top'
+                  : bg.focus === 'center'
+                    ? 'top-0 h-full object-center'
+                    : 'top-0 h-full object-top'
               } ${isActive ? 'pis-slow-zoom' : ''}`}
             />
           </div>
@@ -129,7 +131,9 @@ export default function Hero() {
       })}
 
       <div className="absolute inset-0 bg-gradient-to-b from-foreground-950/70 via-foreground-950/45 to-foreground-950/90" />
-      <div className="absolute inset-0 bg-gradient-to-r from-foreground-950/65 via-transparent to-transparent" />
+      {/* 사진을 바꿔도 글씨가 읽히도록 항상 깔리는 어두운 층: 전체 + 글씨가 있는 왼쪽 */}
+      <div className="absolute inset-0 bg-foreground-950/15" />
+      <div className="absolute inset-0 bg-gradient-to-r from-foreground-950/75 via-foreground-950/20 to-transparent" />
 
       <div className="relative z-10 flex-1 w-full px-4 md:px-8 pt-32 md:pt-40 pb-14 flex flex-col justify-center">
         <div className="w-full max-w-7xl mx-auto">
