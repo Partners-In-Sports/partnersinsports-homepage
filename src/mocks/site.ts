@@ -329,7 +329,7 @@ const aboutContentBase = {
     '다양한 국제스포츠 현장경험 및 국제스포츠기관과의 강력한 네트워크를 바탕으로 스포츠단체, 기업 및 운동선수의 성공을 돕는 최고의 파트너가 될 것이며, 궁극적으로 우리나라 스포츠의 선진화에 기여하고자 합니다.',
   ],
   image:
-    `${uploadsBase}about-seoul-office.jpg`,
+    `${uploadsBase}about-hongdae-street.webp`,
   imageAlt: 'Partners in Sports meeting room in Seoul',
 };
 

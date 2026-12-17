@@ -42,7 +42,7 @@ export default function AboutIntro() {
                 src={aboutContent.image}
                 alt={aboutContent.imageAlt}
                 title="Partners in Sports team — Seoul"
-                className="w-full h-full object-cover object-top"
+                className="w-full h-full object-cover object-center"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-foreground-950/60 via-transparent to-transparent" />
               <span className="absolute bottom-5 left-5 font-label text-[11px] tracking-[0.2em] uppercase text-background-50">
