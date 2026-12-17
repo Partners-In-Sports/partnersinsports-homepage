@@ -20,19 +20,19 @@
   "workDescription": "스포츠 산업 전반에서 수행한 프로젝트를 소개합니다.",
   "research": {
     "text": "스포츠 분야 연구 프로젝트 수행\n데이터 분석 기반 전략 수립 및 인사이트 제공",
-    "image": "/uploads/work-research.jpg"
+    "image": "/uploads/mainmenu_research-projects.jpg"
   },
   "events": {
     "text": "국내외 스포츠 이벤트 기획 및 운영",
-    "image": "/uploads/work-events.jpg"
+    "image": "/uploads/mainmenu_sporting-events-consulting.jpg"
   },
   "global": {
     "text": "해외 대학·기관과의 협력 및 교류 프로젝트 추진\n국제 공동 연구 및 교육 프로그램 운영",
-    "image": "/uploads/work-global.jpg"
+    "image": "/uploads/mainmenu_global-partnerships.png"
   },
   "merchandising": {
     "text": "브랜드/캐릭터 등 IP를 활용한\n굿즈 기획·제작·판매",
-    "image": "/uploads/work-merch.jpg"
+    "image": "/uploads/mainmenu_merchandising.png"
   },
   "aboutPanelText": "회사와 구성원, 그리고 우리가 지향하는 파트너의 모습을 소개합니다.",
   "projectsPanelText": "스포츠 산업 전 분야의 프로젝트를 살펴보세요.",
